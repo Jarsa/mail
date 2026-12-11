@@ -109,6 +109,7 @@ class TestMassMailing(TransactionCase, MockSmtplibCase):
                 "bounce_description": "Unable to connect to MX servers",
             }
             tracking_email.event_create(event_type, metadata)
+            self.assertEqual(tracking_email.state, state)
             self.assertEqual(stat.trace_status, "bounce")
 
     def test_tracking_email_hard_bounce(self):
