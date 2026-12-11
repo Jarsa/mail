@@ -1,6 +1,6 @@
 # Translation of Odoo Server.
 # This file contains the translation of the following modules:
-# * mail_tracking_mass_mailing
+# * mail_recipient_tracking_mass_mailing
 #
 # Translators:
 # OCA Transbot <transbot@odoo-community.org>, 2017
@@ -20,106 +20,106 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Weblate 3.10\n"
 
-#. module: mail_tracking_mass_mailing
-#: model_terms:ir.ui.view,arch_db:mail_tracking_mass_mailing.mailing_trace_view_form
+#. module: mail_recipient_tracking_mass_mailing
+#: model_terms:ir.ui.view,arch_db:mail_recipient_tracking_mass_mailing.mailing_trace_view_form
 msgid "Country"
 msgstr "País"
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.model.fields,field_description:mail_tracking_mass_mailing.field_mailing_contact__email_bounced
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.model.fields,field_description:mail_recipient_tracking_mass_mailing.field_mailing_contact__email_bounced
 msgid "Email Bounced"
 msgstr ""
 
-#. module: mail_tracking_mass_mailing
-#: model_terms:ir.ui.view,arch_db:mail_tracking_mass_mailing.mailing_contact_view_search
+#. module: mail_recipient_tracking_mass_mailing
+#: model_terms:ir.ui.view,arch_db:mail_recipient_tracking_mass_mailing.mailing_contact_view_search
 msgid "Email bounced"
 msgstr "Email devolvido"
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.model.fields,field_description:mail_tracking_mass_mailing.field_mailing_contact__email_score
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.model.fields,field_description:mail_recipient_tracking_mass_mailing.field_mailing_contact__email_score
 msgid "Email score"
 msgstr "Pontuação do email"
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.ui.menu,name:mail_tracking_mass_mailing.mail_tracking_email_menu
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.ui.menu,name:mail_recipient_tracking_mass_mailing.mail_tracking_email_menu
 msgid "Emails"
 msgstr ""
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.ui.menu,name:mail_tracking_mass_mailing.mail_tracking_event_menu
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.ui.menu,name:mail_recipient_tracking_mass_mailing.mail_tracking_event_menu
 msgid "Events"
 msgstr "Eventos"
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.model.fields,field_description:mail_tracking_mass_mailing.field_mail_tracking_email__mail_id_int
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.model.fields,field_description:mail_recipient_tracking_mass_mailing.field_mail_tracking_email__mail_id_int
 msgid "Mail ID"
 msgstr "ID do Email"
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.model.fields,field_description:mail_tracking_mass_mailing.field_mail_tracking_email__mail_stats_id
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.model.fields,field_description:mail_recipient_tracking_mass_mailing.field_mail_tracking_email__mail_stats_id
 msgid "Mail statistics"
 msgstr "Estatísticas de correio"
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.model.fields,field_description:mail_tracking_mass_mailing.field_mailing_trace__mail_tracking_id
-#: model:ir.ui.menu,name:mail_tracking_mass_mailing.mail_tracking_menu
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.model.fields,field_description:mail_recipient_tracking_mass_mailing.field_mailing_trace__mail_tracking_id
+#: model:ir.ui.menu,name:mail_recipient_tracking_mass_mailing.mail_tracking_menu
 msgid "Mail tracking"
 msgstr "Rastreamento de correio"
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.actions.act_window,name:mail_tracking_mass_mailing.action_view_mail_tracking_email
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.actions.act_window,name:mail_recipient_tracking_mass_mailing.action_view_mail_tracking_email
 msgid "Mail tracking emails"
 msgstr "Emails rastreados"
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.actions.act_window,name:mail_tracking_mass_mailing.action_view_mail_tracking_event
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.actions.act_window,name:mail_recipient_tracking_mass_mailing.action_view_mail_tracking_event
 msgid "Mail tracking events"
 msgstr "Eventos rastreados"
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.model,name:mail_tracking_mass_mailing.model_mail_tracking_email
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.model,name:mail_recipient_tracking_mass_mailing.model_mail_tracking_email
 msgid "MailTracking email"
 msgstr "Email do MailTracking"
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.model,name:mail_tracking_mass_mailing.model_mail_tracking_event
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.model,name:mail_recipient_tracking_mass_mailing.model_mail_tracking_event
 msgid "MailTracking event"
 msgstr "Evento do MailTracking"
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.model,name:mail_tracking_mass_mailing.model_mailing_contact
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.model,name:mail_recipient_tracking_mass_mailing.model_mailing_contact
 #, fuzzy
 msgid "Mailing Contact"
 msgstr "Contacto do email em massa"
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.model,name:mail_tracking_mass_mailing.model_mailing_trace
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.model,name:mail_recipient_tracking_mass_mailing.model_mailing_trace
 #, fuzzy
 msgid "Mailing Statistics"
 msgstr "Estatísticas de correio"
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.model.fields,field_description:mail_tracking_mass_mailing.field_mail_tracking_email__mass_mailing_id
-#: model:ir.model.fields,field_description:mail_tracking_mass_mailing.field_mail_tracking_event__mass_mailing_id
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.model.fields,field_description:mail_recipient_tracking_mass_mailing.field_mail_tracking_email__mass_mailing_id
+#: model:ir.model.fields,field_description:mail_recipient_tracking_mass_mailing.field_mail_tracking_event__mass_mailing_id
 msgid "Mass mailing"
 msgstr "Emails em massa"
 
-#. module: mail_tracking_mass_mailing
-#: model_terms:ir.ui.view,arch_db:mail_tracking_mass_mailing.mailing_trace_view_form
+#. module: mail_recipient_tracking_mass_mailing
+#: model_terms:ir.ui.view,arch_db:mail_recipient_tracking_mass_mailing.mailing_trace_view_form
 msgid "OS"
 msgstr "S.O."
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.model,name:mail_tracking_mass_mailing.model_mail_mail
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.model,name:mail_recipient_tracking_mass_mailing.model_mail_mail
 msgid "Outgoing Mails"
 msgstr "Mensagens a Enviar"
 
-#. module: mail_tracking_mass_mailing
-#: model:ir.model.fields,field_description:mail_tracking_mass_mailing.field_mailing_trace__tracking_event_ids
+#. module: mail_recipient_tracking_mass_mailing
+#: model:ir.model.fields,field_description:mail_recipient_tracking_mass_mailing.field_mailing_trace__tracking_event_ids
 msgid "Tracking events"
 msgstr "Eventos de rastreamento"
 
-#. module: mail_tracking_mass_mailing
-#: model_terms:ir.ui.view,arch_db:mail_tracking_mass_mailing.mailing_trace_view_form
+#. module: mail_recipient_tracking_mass_mailing
+#: model_terms:ir.ui.view,arch_db:mail_recipient_tracking_mass_mailing.mailing_trace_view_form
 msgid "User agent"
 msgstr "Agente do utilizador"
